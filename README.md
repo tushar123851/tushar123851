@@ -11,15 +11,12 @@
 
 <br/>
 
-<a href="https://tushars-tech-canvas.lovable.app/">
-<img src="https://img.shields.io/badge/Portfolio-Visit%20Website-0066FF?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-<a href="https://tusharvala.netlify.app/">
-<img src="https://img.shields.io/badge/Portfolio-Explore%20More-00C7B7?style=for-the-badge&logo=netlify&logoColor=white"/>
+<a href="https://tushar-vala-portfolio.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-Visit%20My%20Website-0066FF?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 
-<a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<a href="https://github.com/tushar123851">
+<img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </div>
@@ -46,11 +43,13 @@ I enjoy transforming raw data into meaningful business insights and developing i
 ## 🛠️ Technical Skills
 
 ### Programming Languages
+
 <p>
 <img src="https://skillicons.dev/icons?i=python,js,ts,java,mysql" />
 </p>
 
 ### Data Analytics & Visualization
+
 <p>
 <img src="https://img.shields.io/badge/Power%20BI-F1C40F?style=for-the-badge&logo=powerbi&logoColor=black"/>
 <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white"/>
@@ -61,6 +60,7 @@ I enjoy transforming raw data into meaningful business insights and developing i
 </p>
 
 ### AI / Machine Learning / Deep Learning
+
 <p>
 <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn"/>
 <img src="https://img.shields.io/badge/NLP-Natural%20Language%20Processing-8E44AD?style=for-the-badge"/>
@@ -69,6 +69,7 @@ I enjoy transforming raw data into meaningful business insights and developing i
 </p>
 
 ### Development Tools & Technologies
+
 <p>
 <img src="https://skillicons.dev/icons?i=git,github,vscode,react,nodejs,fastapi,streamlit,mysql"/>
 </p>
@@ -78,36 +79,40 @@ I enjoy transforming raw data into meaningful business insights and developing i
 ## 🚀 Featured Projects
 
 ### 01. BhashaAI – Multilingual AI Assistant
+
 An AI-powered multilingual assistant designed to support communication across languages.
 
 **Technologies:** Python, NLP, AI, Speech Processing.
 
 ### 02. Customer Purchase Prediction System
+
 A machine learning application that predicts customer purchase behavior using data preprocessing, feature engineering and predictive modeling.
 
 **Technologies:** Python, Pandas, Scikit-learn, Machine Learning, MVC.
 
 ### 03. AI Sleep Alarm Detector
+
 An intelligent application exploring sleep-related detection and smart alarm functionality.
 
 **Technologies:** Python, Machine Learning, AI.
 
 ### 04. AdventureWorks Sales Dashboard
+
 An interactive business intelligence dashboard that analyzes sales performance and provides actionable insights.
 
 **Technologies:** Power BI, DAX, Data Modeling, Data Visualization.
 
 ### 05. Virtual Handwriting – Air Writing
+
 An interactive computer vision project that explores writing in the air using hand gestures.
 
 **Technologies:** Python, OpenCV, Computer Vision.
 
 ### 06. Zomato Sales Analysis
+
 A data analytics project exploring restaurant sales, customer behavior and business performance.
 
 **Technologies:** Python, SQL, Excel, Power BI.
-
-> Replace the project names above with links to your actual GitHub repositories before publishing.
 
 ---
 
@@ -115,13 +120,13 @@ A data analytics project exploring restaurant sales, customer behavior and busin
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=tushar123851&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tushar123851&layout=compact&theme=tokyonight&hide_border=true"/>
 
 <br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true"/>
+<img width="70%" src="https://streak-stats.demolab.com?user=tushar123851&theme=tokyonight&hide_border=true"/>
 
 </div>
 
@@ -131,7 +136,7 @@ A data analytics project exploring restaurant sales, customer behavior and busin
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake Animation"/>
+<img src="https://raw.githubusercontent.com/tushar123851/tushar123851/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake Animation"/>
 
 </div>
 
@@ -154,12 +159,8 @@ I'm always interested in connecting with developers, data professionals, recruit
 
 <div align="center">
 
-<a href="https://tushars-tech-canvas.lovable.app/">
-<img src="https://img.shields.io/badge/Personal%20Portfolio-0066FF?style=for-the-badge&logo=google-chrome&logoColor=white"/>
-</a>
-
-<a href="https://tusharvala.netlify.app/">
-<img src="https://img.shields.io/badge/Portfolio-00C7B7?style=for-the-badge&logo=netlify&logoColor=white"/>
+<a href="https://github.com/tushar123851">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <a href="https://www.linkedin.com/">
