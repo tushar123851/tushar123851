@@ -79,17 +79,7 @@ I enjoy transforming raw data into practical business insights and building mach
 
 ## 🚀 Featured Projects
 
-### 01. AdventureWorks Sales Dashboard
-
-Built an interactive Power BI dashboard with AdventureWorks data to analyze sales performance, product trends and regional results. Presented executive KPIs through clear visuals and drill-through analysis for deeper business review.
-
-**Technologies:** Power BI, DAX, Data Modeling, Data Visualization.
-
-🔗 [View Project](https://github.com/tushar123851/AdventureWorks_Sales_Dashboard)
-
----
-
-### 02. AI Sleep / Drowsiness Detection
+### 01. AI Sleep / Drowsiness Detection
 
 Developed a computer-vision workflow using OpenCV and MediaPipe to analyze facial and eye information, identify signs of drowsiness and support real-time alert detection.
 
@@ -99,7 +89,7 @@ Developed a computer-vision workflow using OpenCV and MediaPipe to analyze facia
 
 ---
 
-### 03. Customer Purchase Prediction – MVC
+### 02. Customer Purchase Prediction – MVC
 
 Built an MVC-based machine-learning application using Flask to predict customer purchase behaviour from customer-related features, connecting model predictions with a structured user interface.
 
@@ -109,7 +99,7 @@ Built an MVC-based machine-learning application using Flask to predict customer 
 
 ---
 
-### 04. BhashaAI – Multilingual AI Learning Assistant
+### 03. BhashaAI – Multilingual AI Learning Assistant
 
 **BhashaAI** is a Streamlit-based personal AI learning assistant designed to make technical learning easier, clearer, and more interactive.
 
