@@ -1,3 +1,4 @@
+
 <!-- ===================================================== -->
 <!--             TUSHAR VALA - GITHUB PROFILE              -->
 <!-- ===================================================== -->
@@ -10,14 +11,16 @@
 
 <br/>
 
-<a href="https://tushar-vala-portfolio.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-Visit%20My%20Website-0066FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Visit my portfolio"/>
-</a>
 <a href="https://github.com/tushar123851">
   <img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile"/>
 </a>
+
 <a href="https://www.linkedin.com/in/tushar-vala-1b7304252/">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile"/>
+</a>
+
+<a href="https://ai-sleep-alarm-detector-inukfu62bgzgzu2jj9kgwr.streamlit.app/">
+  <img src="https://img.shields.io/badge/Live%20AI%20Project-Try%20Now-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live AI Sleep Alarm Detector"/>
 </a>
 
 </div>
@@ -37,7 +40,7 @@ I enjoy transforming raw data into practical business insights and building mach
 - 🐍 Working with Python, SQL, data science libraries and model-development workflows.
 - 🚀 Continuously learning, experimenting and building practical projects.
 
-**My goal:** Turn data into meaningful decisions and ideas into intelligent solutions.
+**My Goal:** Turn data into meaningful decisions and ideas into intelligent solutions.
 
 ---
 
@@ -74,22 +77,36 @@ I enjoy transforming raw data into practical business insights and building mach
   <img src="https://skillicons.dev/icons?i=git,github,vscode,react,nodejs,fastapi,flask,streamlit" alt="Development tools"/>
 </p>
 
-
 ---
 
 ## 🚀 Featured Projects
 
-### 01. AI Sleep / Drowsiness Detection
+### 01. 😴 AI Sleep Alarm Detector
 
-Developed a computer-vision workflow using OpenCV and MediaPipe to analyze facial and eye information, identify signs of drowsiness and support real-time alert detection.
+Developed a computer-vision application using OpenCV and MediaPipe to analyze facial and eye information, identify prolonged eye closure and support real-time alert detection.
 
-**Technologies:** Python, OpenCV, MediaPipe, Computer Vision.
+**Key Features:**
+- Real-time webcam monitoring.
+- Face mesh and eye landmark detection.
+- Eye Aspect Ratio (EAR) calculation.
+- Blink and sleep-event tracking.
+- Alarm alert system.
+- Interactive Streamlit dashboard.
 
-🔗 [View Project](https://github.com/tushar123851/AI-Sleep-Alarm-Detector)
+**Technologies:** Python, OpenCV, MediaPipe, NumPy, Streamlit, WebRTC.
+
+<p>
+  <a href="https://github.com/tushar123851/AI-Sleep-Alarm-Detector">
+    <img src="https://img.shields.io/badge/GitHub-View%20Source-181717?style=for-the-badge&logo=github" alt="Source code"/>
+  </a>
+  <a href="https://ai-sleep-alarm-detector-inukfu62bgzgzu2jj9kgwr.streamlit.app/">
+    <img src="https://img.shields.io/badge/Streamlit-Live%20Demo-FF4B4B?style=for-the-badge&logo=streamlit" alt="Live application"/>
+  </a>
+</p>
 
 ---
 
-### 02. Customer Purchase Prediction – MVC
+### 02. 🛒 Customer Purchase Prediction – MVC
 
 Built an MVC-based machine-learning application using Flask to predict customer purchase behaviour from customer-related features, connecting model predictions with a structured user interface.
 
@@ -99,15 +116,15 @@ Built an MVC-based machine-learning application using Flask to predict customer 
 
 ---
 
-### 03. BhashaAI – Multilingual AI Learning Assistant
+### 03. 🌐 BhashaAI – Multilingual AI Learning Assistant
 
-**BhashaAI** is a Streamlit-based personal AI learning assistant designed to make technical learning easier, clearer, and more interactive.
+**BhashaAI** is a Streamlit-based personal AI learning assistant designed to make technical learning easier, clearer and more interactive.
 
-Users can ask questions about programming and AI topics and receive explanations, examples, and practical guidance through a conversational interface.
+Users can ask questions about programming and AI topics and receive explanations, examples and practical guidance through a conversational interface.
 
 **Project Goal:** Make difficult technical concepts easier to understand through an AI-powered learning experience.
 
-**Technologies:** Python, Streamlit, AI, NLP.
+**Technologies:** Python, Streamlit, AI, NLP, Generative AI.
 
 🔗 [View Project](https://github.com/tushar123851/BhashaAI)
 
@@ -115,7 +132,8 @@ Users can ask questions about programming and AI topics and receive explanations
 
 ## 💼 Experience
 
-**Data Analyst Intern — Aaziko Global LLP, Surat**  
+**Data Analyst Intern — Aaziko Global LLP, Surat**
+
 *October 2025 – March 2026*
 
 - Worked on data cleaning, data visualization, report generation and extracting meaningful business insights from datasets.
@@ -126,11 +144,13 @@ Users can ask questions about programming and AI topics and receive explanations
 
 ## 🎓 Education
 
-**Bachelor of Computer Science (Information Technology)**  
+**Bachelor of Computer Science (Information Technology)**
+
 Veer Narmad South Gujarat University, Surat  
 2023–2025 | Average: 85.13%
 
-**Higher Secondary Education (12th Grade)**  
+**Higher Secondary Education (12th Grade)**
+
 Ashadeep Vidhyalay, Surat  
 2021–2022 | Score: 93.71%
 
@@ -140,9 +160,13 @@ Ashadeep Vidhyalay, Surat
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=tushar123851&show_icons=true&theme=tokyonight&hide_border=true" alt="Tushar's GitHub statistics"/>
+<a href="https://github.com/tushar123851">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=tushar123851&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=86400" alt="Tushar's GitHub statistics"/>
+</a>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tushar123851&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
+<a href="https://github.com/tushar123851">
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tushar123851&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=86400" alt="Most used programming languages"/>
+</a>
 
 <br/><br/>
 
@@ -168,7 +192,7 @@ Ashadeep Vidhyalay, Surat
 - Retrieval-Augmented Generation (RAG).
 - Advanced Machine Learning and model evaluation.
 - Deep Learning and Natural Language Processing.
-- Advanced Power BI, SQL and business intelligence.
+- Advanced Power BI, SQL and Business Intelligence.
 - Building and deploying practical AI-powered applications.
 
 ---
@@ -182,11 +206,13 @@ I'm always interested in connecting with developers, data professionals, recruit
 <a href="https://github.com/tushar123851">
   <img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
+
 <a href="https://www.linkedin.com/in/tushar-vala-1b7304252/">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
-<a href="https://tushar-vala-portfolio.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-0066FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+
+<a href="https://ai-sleep-alarm-detector-inukfu62bgzgzu2jj9kgwr.streamlit.app/">
+  <img src="https://img.shields.io/badge/AI%20Sleep%20Alarm-Live%20Demo-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live AI project"/>
 </a>
 
 </div>
@@ -196,6 +222,8 @@ I'm always interested in connecting with developers, data professionals, recruit
 <div align="center">
 
 ### 💙 "Turning Ideas into Intelligence, and Data into Decisions."
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&pause=1500&color=0066FF&center=true&vCenter=true&width=600&lines=Thanks+for+visiting+my+GitHub!;Let's+Build+Something+Amazing!" alt="Thank you animation"/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0066FF,50:4338CA,100:7C3AED&height=120&section=footer" width="100%" alt="Footer banner"/>
 
